@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-21T00:05:41 IST" name="Suite" finished-at="2025-09-21T00:05:55 IST" duration-ms="14055">
+    <groups>
+    </groups>
+    <test started-at="2025-09-21T00:05:41 IST" name="Test" finished-at="2025-09-21T00:05:55 IST" duration-ms="14055">
+      <class name="indiacricket_pp.loginpage_java">
+        <test-method signature="loginpage()[pri:0, instance:indiacricket_pp.loginpage_java@8f4ea7c]" started-at="2025-09-21T00:05:50 IST" name="loginpage" finished-at="2025-09-21T00:05:55 IST" duration-ms="4615" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginpage -->
+      </class> <!-- indiacricket_pp.loginpage_java -->
+      <class name="indiacricket_pp.homepage_java">
+        <test-method signature="homepage()[pri:0, instance:indiacricket_pp.homepage_java@1189dd52]" started-at="2025-09-21T00:05:41 IST" name="homepage" finished-at="2025-09-21T00:05:50 IST" duration-ms="9413" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- homepage -->
+      </class> <!-- indiacricket_pp.homepage_java -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
